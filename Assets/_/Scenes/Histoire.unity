@@ -149,6 +149,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   nomDeLaScene: Menu
+  transition: {fileID: 763372184}
 --- !u!224 &139040280
 RectTransform:
   m_ObjectHideFlags: 0

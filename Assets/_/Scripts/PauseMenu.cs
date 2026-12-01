@@ -8,7 +8,7 @@ public class PauseMenu : MonoBehaviour
 
     public UnityEvent onPause;
     public UnityEvent onResume;
-
+    
     bool isPaused = false;
 
     // Basculer entre pause et reprise
@@ -24,6 +24,7 @@ public class PauseMenu : MonoBehaviour
         isPaused = true;
         menuPanel.SetActive(true);
         Time.timeScale = 0f;
+        AudioListener.pause = true;
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
         onPause.Invoke();
@@ -36,6 +37,7 @@ public class PauseMenu : MonoBehaviour
         EventSystem.current.SetSelectedGameObject(null); // Sinon le bouton cliqué reste « Selected »
         menuPanel.SetActive(false);
         Time.timeScale = 1f;
+        AudioListener.pause = false;
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
         onResume.Invoke();
@@ -45,5 +47,6 @@ public class PauseMenu : MonoBehaviour
     void OnDestroy()
     {
         Time.timeScale = 1f;
+        AudioListener.pause = false;
     }
 }
