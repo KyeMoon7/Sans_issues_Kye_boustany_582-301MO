@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class AnimatorAudioSync : MonoBehaviour
+public class AnimationAudioSync : MonoBehaviour
 {
     public Animator animator;
     public string stateName;

@@ -3,7 +3,7 @@ using UnityEngine;
 /// <summary>
 /// Plays a random audio clip at a specific animation moment.
 /// </summary>
-public class AnimationAudioSync : MonoBehaviour
+public class Glitch : MonoBehaviour
 {
     [Tooltip("List of audio clips to choose from randomly.")]
     public AudioClip[] audioClips;
