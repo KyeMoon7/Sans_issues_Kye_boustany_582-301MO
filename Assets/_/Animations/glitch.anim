@@ -645,7 +645,7 @@ AnimationClip:
   - time: 0.8
     functionName: EnableImage
     data: 
-    objectReferenceParameter: {fileID: 0}
+    objectReferenceParameter: {fileID: 21300000, guid: a1fcf9e48854a004293ed5d2a7bc2eed, type: 3}
     floatParameter: 0
     intParameter: 0
     messageOptions: 0
