@@ -19263,7 +19263,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!199 &1302058105
 ParticleSystemRenderer:
   serializedVersion: 7
@@ -24076,8 +24076,8 @@ Transform:
   m_GameObject: {fileID: 1302058104}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 51.699997, y: 38.4, z: -15.399998}
-  m_LocalScale: {x: 6.864478, y: 6.864478, z: 6.864478}
+  m_LocalPosition: {x: 51.699997, y: 38.4, z: -25}
+  m_LocalScale: {x: 3.9521544, y: 3.9521544, z: 3.9521544}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -32532,8 +32532,8 @@ ParticleSystem:
   ShapeModule:
     serializedVersion: 6
     enabled: 1
-    type: 4
-    angle: 47.5
+    type: 8
+    angle: 31.6
     length: 5
     boxThickness: {x: 0, y: 0, z: 0}
     radiusThickness: 1
@@ -32619,7 +32619,7 @@ ParticleSystem:
     sphericalDirectionAmount: 0
     randomPositionAmount: 0
     radius:
-      value: 1
+      value: 8.61
       mode: 0
       spread: 0
       speed:
@@ -32738,7 +32738,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 200
+      scalar: 370.7
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -36633,8 +36633,8 @@ Transform:
   m_GameObject: {fileID: 1950747681}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 42.6, y: 38.4, z: -59.2}
-  m_LocalScale: {x: 6.864478, y: 6.864478, z: 6.864478}
+  m_LocalPosition: {x: 35, y: 38.4, z: -34.7}
+  m_LocalScale: {x: 3.9521544, y: 3.9521544, z: 3.9521544}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
